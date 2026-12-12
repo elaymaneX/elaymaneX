@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Aymane 👋</h1>
 
 <p align="center">
-  <b>ML Engineer · Quantum Optics · Builder</b>
+  <b>ML Engineer · CEO &amp; Co-founder of <a href="https://xcontrol.ma">Xcontrol</a> · Builder</b>
 </p>
 
 <p align="center">
@@ -14,8 +14,9 @@
 
 ### About me
 
+- 🚀 **CEO & Co-founder of [Xcontrol](https://xcontrol.ma)**, a multi-tenant ERP for Moroccan SMEs (Django · PostgreSQL RLS · React · AWS)
 - 🔬 MSc in **Quantum Information & Photonics** (UPV Valencia)
-- 🧠 Building **physics-informed ML** for optical coherence tomography at CVBLabs
+- 🧠 Built **physics-informed ML** for optical coherence tomography at CVBLabs
 - 🏢 Previously **BI Engineer @ Amazon EU** — ETL pipelines, demand forecasting, executive dashboards
 - 🏆 Winner of the **Oliver Wyman HackatOW** pan-European consulting challenge
 - 🌍 Based in Spain · Open to roles across Europe
@@ -38,6 +39,13 @@
   <img src="https://img.shields.io/badge/-XGBoost-189FDD?style=flat" />
 </p>
 <p>
+  <img src="https://img.shields.io/badge/-Django-092E20?style=flat&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/-React-20232A?style=flat&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/-Celery-37814A?style=flat&logo=celery&logoColor=white" />
+  <img src="https://img.shields.io/badge/-Redis-DC382D?style=flat&logo=redis&logoColor=white" />
+</p>
+<p>
   <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/-MLflow-0194E2?style=flat&logo=mlflow&logoColor=white" />
@@ -55,8 +63,8 @@
 
 ### Currently
 
-- 🔭 Wrapping up my research internship at CVBLabs (inverse modeling with JAX/Flax)
-- 🛠️ Building agentic AI automations and side projects
+- 🏢 Growing [Xcontrol](https://xcontrol.ma): invoicing, accounting, inventory, CRM, POS, HR & payroll for Moroccan SMEs
+- 🛠️ Building new ventures and agentic AI automations
 - 📝 Writing about [AI, finance & physics on my blog](https://aymaneelam.dev/blog)
 
 
